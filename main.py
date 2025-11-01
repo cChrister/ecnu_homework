@@ -12,10 +12,13 @@ if __name__ == '__main__':
 
 
     dataset = MyDataset('data/train/img', 'data/train/gt')
+    dataset_test = MyDataset('data/val/img', 'data/val/gt')
     dataloader = DataLoader(dataset=dataset, batch_size=5, shuffle=True)
+    dataloader_test = DataLoader(dataset=dataset_test, batch_size=5, shuffle=True)
 
     model = UNet(in_channels=1, out_channels=1)
 
-    trainer = Trainer(dataloader, model, args)
+    print("\033[31mStatring Training\033[0m")
+    trainer = Trainer(dataloader, dataloader_test, model, args)
     trainer.train_model()
-
+    print("\033[31m#Training Ending\033[0m")

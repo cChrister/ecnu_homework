@@ -1,0 +1,5 @@
+*.pth*
+__pycache__/
+.idea/
+.vscode/
+data/
