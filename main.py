@@ -11,10 +11,10 @@ if __name__ == '__main__':
     args = cfg_loader.get_config()
 
 
-    dataset = MyDataset('data/train/img', 'data/train/gt')
+    dataset = MyDataset('data/val/img', 'data/val/gt')
     dataset_test = MyDataset('data/val/img', 'data/val/gt')
     dataloader = DataLoader(dataset=dataset, batch_size=5, shuffle=True)
-    dataloader_test = DataLoader(dataset=dataset_test, batch_size=5, shuffle=True)
+    dataloader_test = DataLoader(dataset=dataset_test, batch_size=4, shuffle=True)
 
     model = UNet(in_channels=1, out_channels=1)
 

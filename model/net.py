@@ -55,6 +55,16 @@ class UNet(nn.Module):
             nn.Conv2d(out_channels, out_channels, kernel_size=3, padding=1),
             nn.ReLU(inplace=True),
         )
+    # def conv_block(self, in_channels, out_channels):
+    #     return nn.Sequential(
+    #         nn.Conv2d(in_channels, out_channels, kernel_size=3, padding=1),
+    #         nn.BatchNorm2d(out_channels),
+    #         nn.ReLU(inplace=True),
+    #         nn.Conv2d(out_channels, out_channels, kernel_size=3, padding=1),
+    #         nn.BatchNorm2d(out_channels),
+    #         nn.ReLU(inplace=True),
+    #     )
+
 
     def forward(self, x):
         enc1 = self.enc1(x)
@@ -69,6 +79,7 @@ class UNet(nn.Module):
         dec2 = self.dec2(torch.cat((self.upconv2(dec3), enc2), dim=1))
         dec1 = self.dec1(torch.cat((self.upconv1(dec2), enc1), dim=1))
 
+        # return self.out_conv(dec1)
         return torch.sigmoid(self.out_conv(dec1))
 
 if __name__ == "__main__":

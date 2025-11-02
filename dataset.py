@@ -70,8 +70,8 @@ class MyDataset(Dataset):
         img_, mask_ = Image.open(img_path), Image.open(mask_path)
 
         # 将PIL Image转换为numpy数组以便获取形状和数值范围
-        img_np = np.array(img_)
-        mask_np = np.array(mask_)
+        # img_np = np.array(img_)
+        # mask_np = np.array(mask_)
         # print(f"img.shape: {img_np.shape}, img.min: {img_np.min()}, img.max: {img_np.max()}")
         # print(f"mask.shape: {mask_np.shape}, mask.min: {mask_np.min()}, mask.max: {mask_np.max()}")
         

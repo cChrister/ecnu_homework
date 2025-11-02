@@ -1,0 +1,768 @@
+epoch0------train_loss:1.1273209055885673
+[31mepoch0--------val_loss:0.013272391554589072[0m
+epoch1------train_loss:1.2329158782958984
+[31mepoch1--------val_loss:0.013400523302455744[0m
+epoch2------train_loss:1.2872638702392578
+[31mepoch2--------val_loss:0.013066313539942106[0m
+epoch3------train_loss:1.2384471893310547
+[31mepoch3--------val_loss:0.013378779403865337[0m
+epoch4------train_loss:1.2532901763916016
+[31mepoch4--------val_loss:0.013196648719410101[0m
+epoch5------train_loss:1.2481193542480469
+[31mepoch5--------val_loss:0.012603972010159245[0m
+epoch6------train_loss:1.239492416381836
+[31mepoch6--------val_loss:0.01351424353197217[0m
+epoch7------train_loss:1.2160758972167969
+[31mepoch7--------val_loss:0.013302231052269539[0m
+epoch8------train_loss:1.235870361328125
+[31mepoch8--------val_loss:0.013060676089177528[0m
+epoch9------train_loss:1.242319107055664
+[31mepoch9--------val_loss:0.013185459227922062[0m
+epoch10------train_loss:1.24176025390625
+[31mepoch10--------val_loss:0.013060506278028091[0m
+epoch11------train_loss:1.2280502319335938
+[31mepoch11--------val_loss:0.013652505197872719[0m
+epoch12------train_loss:1.2469329833984375
+[31mepoch12--------val_loss:0.013649580456937352[0m
+epoch13------train_loss:1.221109390258789
+[31mepoch13--------val_loss:0.013806491624563932[0m
+epoch14------train_loss:1.2159900665283203
+[31mepoch14--------val_loss:0.013211017241701484[0m
+epoch15------train_loss:1.2370872497558594
+[31mepoch15--------val_loss:0.013462533087780079[0m
+epoch16------train_loss:1.2395248413085938
+[31mepoch16--------val_loss:0.013573625745872656[0m
+epoch17------train_loss:1.2343368530273438
+[31mepoch17--------val_loss:0.012671873594323793[0m
+epoch0------train_loss:1.2100166656076907
+[31mepoch0--------val_loss:0.013295745903936526 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch1------train_loss:1.2711143493652344
+[31mepoch1--------val_loss:0.013061311872055134 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch2------train_loss:1.2604122161865234
+[31mepoch2--------val_loss:0.014067501916239658 | val_iou:0.0000 | pixel_error:0.0141[0m
+epoch3------train_loss:1.2907161712646484
+[31mepoch3--------val_loss:0.013450198962042728 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch4------train_loss:1.2252826690673828
+[31mepoch4--------val_loss:0.012606175926824411 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch5------train_loss:1.2161502838134766
+[31mepoch5--------val_loss:0.01412133148793752 | val_iou:0.0000 | pixel_error:0.0141[0m
+epoch6------train_loss:1.2865047454833984
+[31mepoch6--------val_loss:0.013893043079103032 | val_iou:0.0000 | pixel_error:0.0139[0m
+epoch7------train_loss:1.2470073699951172
+[31mepoch7--------val_loss:0.012960730896641811 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch0------train_loss:1.163898423500359
+[31mepoch0--------val_mse:0.013506147855271896 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch0------train_loss:1.1564259994775057
+[31mepoch0--------val_mse:0.012534925791745385 | val_iou:0.0000 | pixel_error:0.0125[0m
+epoch1------train_loss:1.230825424194336
+[31mepoch1--------val_mse:0.01391478682247301 | val_iou:0.0000 | pixel_error:0.0139[0m
+epoch2------train_loss:1.2387771606445312
+[31mepoch2--------val_mse:0.012927924438069264 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch3------train_loss:1.2343254089355469
+[31mepoch3--------val_mse:0.012909613860150179 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch4------train_loss:1.2533206939697266
+[31mepoch4--------val_mse:0.012599224535127481 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch5------train_loss:1.253091812133789
+[31mepoch5--------val_mse:0.013502799634200832 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch6------train_loss:1.2356548309326172
+[31mepoch6--------val_mse:0.014074198668822646 | val_iou:0.0000 | pixel_error:0.0141[0m
+epoch7------train_loss:1.2159957885742188
+[31mepoch7--------val_mse:0.012934536673128605 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch8------train_loss:1.2533378601074219
+[31mepoch8--------val_mse:0.013419088131437698 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch9------train_loss:1.28662109375
+[31mepoch9--------val_mse:0.013020027972136935 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch10------train_loss:1.2666893005371094
+[31mepoch10--------val_mse:0.012925127055495977 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch11------train_loss:1.2388801574707031
+[31mepoch11--------val_mse:0.0131070032560577 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch12------train_loss:1.2525959014892578
+[31mepoch12--------val_mse:0.012967343131701151 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch13------train_loss:1.2493362426757812
+[31mepoch13--------val_mse:0.01308297086507082 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch14------train_loss:1.2482528686523438
+[31mepoch14--------val_mse:0.01295721298083663 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch15------train_loss:1.2161083221435547
+[31mepoch15--------val_mse:0.013674503192305565 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch16------train_loss:1.2273616790771484
+[31mepoch16--------val_mse:0.012649282036970058 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch17------train_loss:1.2403831481933594
+[31mepoch17--------val_mse:0.013132010741780201 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch18------train_loss:1.2211418151855469
+[31mepoch18--------val_mse:0.013208389592667421 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch19------train_loss:1.237417221069336
+[31mepoch19--------val_mse:0.01368624383273224 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch20------train_loss:1.2218494415283203
+[31mepoch20--------val_mse:0.013505554447571436 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch21------train_loss:1.2295818328857422
+[31mepoch21--------val_mse:0.013330417374769846 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch22------train_loss:1.2342262268066406
+[31mepoch22--------val_mse:0.013016298413276672 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch23------train_loss:1.2318649291992188
+[31mepoch23--------val_mse:0.013354026479646564 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch24------train_loss:1.2197322845458984
+[31mepoch24--------val_mse:0.012898169768353304 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch25------train_loss:1.2875194549560547
+[31mepoch25--------val_mse:0.012509070608454445 | val_iou:0.0000 | pixel_error:0.0125[0m
+epoch26------train_loss:1.2162342071533203
+[31mepoch26--------val_mse:0.013719347150375446 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch27------train_loss:1.2217960357666016
+[31mepoch27--------val_mse:0.013660855280856291 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch28------train_loss:1.2212715148925781
+[31mepoch28--------val_mse:0.013398403922716776 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch29------train_loss:1.2437973022460938
+[31mepoch29--------val_mse:0.012754228819782535 | val_iou:0.0000 | pixel_error:0.0128[0m
+epoch30------train_loss:1.240457534790039
+[31mepoch30--------val_mse:0.012606218302001556 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch31------train_loss:1.2289505004882812
+[31mepoch31--------val_mse:0.013493347292145094 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch32------train_loss:1.216165542602539
+[31mepoch32--------val_mse:0.013375007159387073 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch33------train_loss:1.2344989776611328
+[31mepoch33--------val_mse:0.013800048967823386 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch34------train_loss:1.2374210357666016
+[31mepoch34--------val_mse:0.012986077461391687 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch35------train_loss:1.2374382019042969
+[31mepoch35--------val_mse:0.012899271833399931 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch36------train_loss:1.2770709991455078
+[31mepoch36--------val_mse:0.013661914505064487 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch37------train_loss:1.2161006927490234
+[31mepoch37--------val_mse:0.013075807597488165 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch38------train_loss:1.2388591766357422
+[31mepoch38--------val_mse:0.01244248302342991 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch39------train_loss:1.216104507446289
+[31mepoch39--------val_mse:0.013114293416341146 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch40------train_loss:1.2409400939941406
+[31mepoch40--------val_mse:0.013753043720498681 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch41------train_loss:1.2214031219482422
+[31mepoch41--------val_mse:0.01244595879688859 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch42------train_loss:1.2160167694091797
+[31mepoch42--------val_mse:0.013396920325855413 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch43------train_loss:1.2874736785888672
+[31mepoch43--------val_mse:0.012937461336453756 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch44------train_loss:1.241220474243164
+[31mepoch44--------val_mse:0.013075087064256271 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch45------train_loss:1.2160472869873047
+[31mepoch45--------val_mse:0.01338183095989128 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch46------train_loss:1.2161369323730469
+[31mepoch46--------val_mse:0.014252768984685341 | val_iou:0.0000 | pixel_error:0.0143[0m
+epoch47------train_loss:1.2160053253173828
+[31mepoch47--------val_mse:0.01360613526776433 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch48------train_loss:1.266439437866211
+[31mepoch48--------val_mse:0.013511319023867449 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch49------train_loss:1.228048324584961
+[31mepoch49--------val_mse:0.014119296722734967 | val_iou:0.0000 | pixel_error:0.0141[0m
+epoch50------train_loss:1.2508201599121094
+[31mepoch50--------val_mse:0.012856335456793508 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch51------train_loss:1.2318687438964844
+[31mepoch51--------val_mse:0.012542682467028499 | val_iou:0.0000 | pixel_error:0.0125[0m
+epoch52------train_loss:1.2264060974121094
+[31mepoch52--------val_mse:0.013326984364539385 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch53------train_loss:1.2512321472167969
+[31mepoch53--------val_mse:0.012952084187418222 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch54------train_loss:1.2530574798583984
+[31mepoch54--------val_mse:0.013014433439821005 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch55------train_loss:1.2801780700683594
+[31mepoch55--------val_mse:0.013399463534976045 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch56------train_loss:1.2160987854003906
+[31mepoch56--------val_mse:0.012922626299162706 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch57------train_loss:1.238229751586914
+[31mepoch57--------val_mse:0.012985907883072892 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch58------train_loss:1.216104507446289
+[31mepoch58--------val_mse:0.012986798149844011 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch59------train_loss:1.2331829071044922
+[31mepoch59--------val_mse:0.012818697063873211 | val_iou:0.0000 | pixel_error:0.0128[0m
+epoch60------train_loss:1.268972396850586
+[31mepoch60--------val_mse:0.013274680512646833 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch61------train_loss:1.2218151092529297
+[31mepoch61--------val_mse:0.012716632569208741 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch62------train_loss:1.2519092559814453
+[31mepoch62--------val_mse:0.013810433757801851 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch63------train_loss:1.216094970703125
+[31mepoch63--------val_mse:0.012703196456034979 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch64------train_loss:1.2344379425048828
+[31mepoch64--------val_mse:0.012293497798964381 | val_iou:0.0000 | pixel_error:0.0123[0m
+epoch65------train_loss:1.2161216735839844
+[31mepoch65--------val_mse:0.013378185918554664 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch66------train_loss:1.2230072021484375
+[31mepoch66--------val_mse:0.012860404172291359 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch67------train_loss:1.2538032531738281
+[31mepoch67--------val_mse:0.013241492910310626 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch68------train_loss:1.2281017303466797
+[31mepoch68--------val_mse:0.013609356945380569 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch69------train_loss:1.2161216735839844
+[31mepoch69--------val_mse:0.01300727017223835 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch70------train_loss:1.2328567504882812
+[31mepoch70--------val_mse:0.013149982473502556 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch71------train_loss:1.2494239807128906
+[31mepoch71--------val_mse:0.013204278113941351 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch72------train_loss:1.2528038024902344
+[31mepoch72--------val_mse:0.013204193130756417 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch73------train_loss:1.2318134307861328
+[31mepoch73--------val_mse:0.01240573472265775 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch74------train_loss:1.2218036651611328
+[31mepoch74--------val_mse:0.013603592213864127 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch75------train_loss:1.2192420959472656
+[31mepoch75--------val_mse:0.012391366277976582 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch76------train_loss:1.221261978149414
+[31mepoch76--------val_mse:0.013789240814124545 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch77------train_loss:1.2304954528808594
+[31mepoch77--------val_mse:0.013026004889979959 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch78------train_loss:1.2489643096923828
+[31mepoch78--------val_mse:0.012976074436058601 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch79------train_loss:1.2696342468261719
+[31mepoch79--------val_mse:0.013057921004171172 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch80------train_loss:1.2821178436279297
+[31mepoch80--------val_mse:0.012601513493185243 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch81------train_loss:1.2191123962402344
+[31mepoch81--------val_mse:0.012749565998092294 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch82------train_loss:1.2535934448242188
+[31mepoch82--------val_mse:0.013511742698028684 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch83------train_loss:1.2162322998046875
+[31mepoch83--------val_mse:0.012885199976153672 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch84------train_loss:1.2534942626953125
+[31mepoch84--------val_mse:0.012958654047300419 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch85------train_loss:1.2253379821777344
+[31mepoch85--------val_mse:0.013029480275387565 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch86------train_loss:1.2668132781982422
+[31mepoch86--------val_mse:0.012295150974144539 | val_iou:0.0000 | pixel_error:0.0123[0m
+epoch87------train_loss:1.2711677551269531
+[31mepoch87--------val_mse:0.013099543517455459 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch88------train_loss:1.2771549224853516
+[31mepoch88--------val_mse:0.013242806463191906 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch89------train_loss:1.227334976196289
+[31mepoch89--------val_mse:0.012639957518937687 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch90------train_loss:1.2730998992919922
+[31mepoch90--------val_mse:0.014230219647288322 | val_iou:0.0000 | pixel_error:0.0142[0m
+epoch91------train_loss:1.2161388397216797
+[31mepoch91--------val_mse:0.013166512673099836 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch92------train_loss:1.2360382080078125
+[31mepoch92--------val_mse:0.01244498366334786 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch93------train_loss:1.2357215881347656
+[31mepoch93--------val_mse:0.014000532682985067 | val_iou:0.0000 | pixel_error:0.0140[0m
+epoch94------train_loss:1.216085433959961
+[31mepoch94--------val_mse:0.013211737852543592 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch95------train_loss:1.2446041107177734
+[31mepoch95--------val_mse:0.012324015609920025 | val_iou:0.0000 | pixel_error:0.0123[0m
+epoch96------train_loss:1.254323959350586
+[31mepoch96--------val_mse:0.013473087145636478 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch97------train_loss:1.2299633026123047
+[31mepoch97--------val_mse:0.013499323666716615 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch98------train_loss:1.2470531463623047
+[31mepoch98--------val_mse:0.013201056746765971 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch99------train_loss:1.2509002685546875
+[31mepoch99--------val_mse:0.012709766315917173 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch100------train_loss:1.2468490600585938
+[31mepoch100--------val_mse:0.01379203808028251 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch101------train_loss:1.2463264465332031
+[31mepoch101--------val_mse:0.012753084379558762 | val_iou:0.0000 | pixel_error:0.0128[0m
+epoch102------train_loss:1.2160720825195312
+[31mepoch102--------val_mse:0.012419721945965042 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch103------train_loss:1.2161598205566406
+[31mepoch103--------val_mse:0.013020282688861093 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch104------train_loss:1.2530708312988281
+[31mepoch104--------val_mse:0.014267646241933107 | val_iou:0.0000 | pixel_error:0.0143[0m
+epoch105------train_loss:1.2459793090820312
+[31mepoch105--------val_mse:0.013623555656522512 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch106------train_loss:1.250253677368164
+[31mepoch106--------val_mse:0.013660982406387726 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch107------train_loss:1.2160472869873047
+[31mepoch107--------val_mse:0.012998030288144946 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch108------train_loss:1.2357139587402344
+[31mepoch108--------val_mse:0.012442483101040125 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch109------train_loss:1.23443603515625
+[31mepoch109--------val_mse:0.01268704755542179 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch110------train_loss:1.2523574829101562
+[31mepoch110--------val_mse:0.013352034303049246 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch111------train_loss:1.2160930633544922
+[31mepoch111--------val_mse:0.013662126924221715 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch112------train_loss:1.2229785919189453
+[31mepoch112--------val_mse:0.01309988236365219 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch113------train_loss:1.2770462036132812
+[31mepoch113--------val_mse:0.012896686559543014 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch114------train_loss:1.2408523559570312
+[31mepoch114--------val_mse:0.013896010195215544 | val_iou:0.0000 | pixel_error:0.0139[0m
+epoch115------train_loss:1.2507972717285156
+[31mepoch115--------val_mse:0.013770591234788299 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch116------train_loss:1.2502002716064453
+[31mepoch116--------val_mse:0.013556374547382196 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch117------train_loss:1.2874431610107422
+[31mepoch117--------val_mse:0.012637964993094405 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch118------train_loss:1.21612548828125
+[31mepoch118--------val_mse:0.012909020607670149 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch119------train_loss:1.2829303741455078
+[31mepoch119--------val_mse:0.013561248934517304 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch120------train_loss:1.2545948028564453
+[31mepoch120--------val_mse:0.013944626164933046 | val_iou:0.0000 | pixel_error:0.0139[0m
+epoch121------train_loss:1.2503318786621094
+[31mepoch121--------val_mse:0.013386578454325596 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch122------train_loss:1.2904930114746094
+[31mepoch122--------val_mse:0.01366623774326096 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch123------train_loss:1.2754058837890625
+[31mepoch123--------val_mse:0.013149855037530264 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch124------train_loss:1.2160758972167969
+[31mepoch124--------val_mse:0.01321322152701517 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch125------train_loss:1.216012954711914
+[31mepoch125--------val_mse:0.013276545330882072 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch126------train_loss:1.2329883575439453
+[31mepoch126--------val_mse:0.013709937610353032 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch127------train_loss:1.2494163513183594
+[31mepoch127--------val_mse:0.012566164135932922 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch128------train_loss:1.2374134063720703
+[31mepoch128--------val_mse:0.013013373594731092 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch129------train_loss:1.2193145751953125
+[31mepoch129--------val_mse:0.012696881002436081 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch130------train_loss:1.2385826110839844
+[31mepoch130--------val_mse:0.013227505454172691 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch131------train_loss:1.2371940612792969
+[31mepoch131--------val_mse:0.012850358927001556 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch132------train_loss:1.2358036041259766
+[31mepoch132--------val_mse:0.013314226176589727 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch133------train_loss:1.2160911560058594
+[31mepoch133--------val_mse:0.012505679779375592 | val_iou:0.0000 | pixel_error:0.0125[0m
+epoch134------train_loss:1.2362194061279297
+[31mepoch134--------val_mse:0.013015069377919039 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch135------train_loss:1.2161388397216797
+[31mepoch135--------val_mse:0.012703493237495422 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch136------train_loss:1.2530174255371094
+[31mepoch136--------val_mse:0.013384755700826645 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch137------train_loss:1.2161521911621094
+[31mepoch137--------val_mse:0.012948523818825683 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch138------train_loss:1.2342357635498047
+[31mepoch138--------val_mse:0.013282903314878544 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch139------train_loss:1.2187442779541016
+[31mepoch139--------val_mse:0.01371417629222075 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch140------train_loss:1.2573394775390625
+[31mepoch140--------val_mse:0.013735453598201275 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch141------train_loss:1.2514152526855469
+[31mepoch141--------val_mse:0.013177744889010986 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch142------train_loss:1.2159805297851562
+[31mepoch142--------val_mse:0.013236491164813438 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch143------train_loss:1.282003402709961
+[31mepoch143--------val_mse:0.012929111253470182 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch144------train_loss:1.2534809112548828
+[31mepoch144--------val_mse:0.013641357577095429 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch145------train_loss:1.2749347686767578
+[31mepoch145--------val_mse:0.01278364386719962 | val_iou:0.0000 | pixel_error:0.0128[0m
+epoch146------train_loss:1.246185302734375
+[31mepoch146--------val_mse:0.013036855341245731 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch147------train_loss:1.2344188690185547
+[31mepoch147--------val_mse:0.014148119060943523 | val_iou:0.0000 | pixel_error:0.0141[0m
+epoch148------train_loss:1.2734527587890625
+[31mepoch148--------val_mse:0.013229582148293654 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch149------train_loss:1.2529335021972656
+[31mepoch149--------val_mse:0.012710359878838062 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch150------train_loss:1.2161140441894531
+[31mepoch150--------val_mse:0.013729562051594257 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch151------train_loss:1.2161674499511719
+[31mepoch151--------val_mse:0.012779151244709889 | val_iou:0.0000 | pixel_error:0.0128[0m
+epoch152------train_loss:1.216012954711914
+[31mepoch152--------val_mse:0.01378674009659638 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch153------train_loss:1.2490196228027344
+[31mepoch153--------val_mse:0.013891940781225761 | val_iou:0.0000 | pixel_error:0.0139[0m
+epoch154------train_loss:1.2384185791015625
+[31mepoch154--------val_mse:0.013354450153807798 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch155------train_loss:1.2307376861572266
+[31mepoch155--------val_mse:0.01300074253231287 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch156------train_loss:1.2160987854003906
+[31mepoch156--------val_mse:0.012419637215013305 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch157------train_loss:1.2211036682128906
+[31mepoch157--------val_mse:0.013321601164837679 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch158------train_loss:1.2652835845947266
+[31mepoch158--------val_mse:0.012706756979847947 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch159------train_loss:1.2351436614990234
+[31mepoch159--------val_mse:0.013282012892886996 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch160------train_loss:1.2532997131347656
+[31mepoch160--------val_mse:0.01330922458631297 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch161------train_loss:1.2340774536132812
+[31mepoch161--------val_mse:0.013025707720468441 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch162------train_loss:1.2734260559082031
+[31mepoch162--------val_mse:0.013334062493716678 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch163------train_loss:1.2345428466796875
+[31mepoch163--------val_mse:0.012288284643242756 | val_iou:0.0000 | pixel_error:0.0123[0m
+epoch164------train_loss:1.2769451141357422
+[31mepoch164--------val_mse:0.013627878855913877 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch165------train_loss:1.2527828216552734
+[31mepoch165--------val_mse:0.013305113495637974 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch166------train_loss:1.2341537475585938
+[31mepoch166--------val_mse:0.013473680630947152 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch167------train_loss:1.2403621673583984
+[31mepoch167--------val_mse:0.01298819660830001 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch168------train_loss:1.2536163330078125
+[31mepoch168--------val_mse:0.013459439078966776 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch169------train_loss:1.2161216735839844
+[31mepoch169--------val_mse:0.013400141770641008 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch170------train_loss:1.2599716186523438
+[31mepoch170--------val_mse:0.013755756430327892 | val_iou:0.0000 | pixel_error:0.0138[0m
+epoch171------train_loss:1.2342109680175781
+[31mepoch171--------val_mse:0.013663483085110784 | val_iou:0.0000 | pixel_error:0.0137[0m
+epoch172------train_loss:1.2246417999267578
+[31mepoch172--------val_mse:0.012822003103792667 | val_iou:0.0000 | pixel_error:0.0128[0m
+epoch173------train_loss:1.2409839630126953
+[31mepoch173--------val_mse:0.013110563935091099 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch174------train_loss:1.2889423370361328
+[31mepoch174--------val_mse:0.01294958358630538 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch175------train_loss:1.216165542602539
+[31mepoch175--------val_mse:0.012986713321879506 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch176------train_loss:1.2161846160888672
+[31mepoch176--------val_mse:0.012604946736246347 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch177------train_loss:1.2404136657714844
+[31mepoch177--------val_mse:0.013259464331592122 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch178------train_loss:1.2190704345703125
+[31mepoch178--------val_mse:0.012968487571924925 | val_iou:0.0000 | pixel_error:0.0130[0m
+epoch179------train_loss:1.2529621124267578
+[31mepoch179--------val_mse:0.013070509458581606 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch180------train_loss:1.2519607543945312
+[31mepoch180--------val_mse:0.013638221115494767 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch181------train_loss:1.2494659423828125
+[31mepoch181--------val_mse:0.013232125667855144 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch182------train_loss:1.2604789733886719
+[31mepoch182--------val_mse:0.013101366193344196 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch183------train_loss:1.2276172637939453
+[31mepoch183--------val_mse:0.013317235590269169 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch184------train_loss:1.253427505493164
+[31mepoch184--------val_mse:0.013874477900875112 | val_iou:0.0000 | pixel_error:0.0139[0m
+epoch185------train_loss:1.2300090789794922
+[31mepoch185--------val_mse:0.012862947614242634 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch186------train_loss:1.2830638885498047
+[31mepoch186--------val_mse:0.013366530106092492 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch187------train_loss:1.2508296966552734
+[31mepoch187--------val_mse:0.013440831874807676 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch188------train_loss:1.2160072326660156
+[31mepoch188--------val_mse:0.012604396014163891 | val_iou:0.0000 | pixel_error:0.0126[0m
+epoch189------train_loss:1.2484569549560547
+[31mepoch189--------val_mse:0.013234159831578532 | val_iou:0.0000 | pixel_error:0.0132[0m
+epoch190------train_loss:1.2530403137207031
+[31mepoch190--------val_mse:0.013281928452973565 | val_iou:0.0000 | pixel_error:0.0133[0m
+epoch191------train_loss:1.2212791442871094
+[31mepoch191--------val_mse:0.01232435435425335 | val_iou:0.0000 | pixel_error:0.0123[0m
+epoch192------train_loss:1.2161579132080078
+[31mepoch192--------val_mse:0.013086573531230291 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch193------train_loss:1.260101318359375
+[31mepoch193--------val_mse:0.013365936543171605 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch194------train_loss:1.2343559265136719
+[31mepoch194--------val_mse:0.012932078136752049 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch195------train_loss:1.2506389617919922
+[31mepoch195--------val_mse:0.012508604520310959 | val_iou:0.0000 | pixel_error:0.0125[0m
+epoch196------train_loss:1.2161617279052734
+[31mepoch196--------val_mse:0.013609144681443771 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch197------train_loss:1.216268539428711
+[31mepoch197--------val_mse:0.012668906555821499 | val_iou:0.0000 | pixel_error:0.0127[0m
+epoch198------train_loss:1.2501449584960938
+[31mepoch198--------val_mse:0.01364572336509203 | val_iou:0.0000 | pixel_error:0.0136[0m
+epoch199------train_loss:1.2531185150146484
+[31mepoch199--------val_mse:0.013494745905821523 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch0------train_loss:1.0562624813988806
+[31mepoch0--------val_mse:0.012505637443003556 | val_iou:0.0000 | pixel_error:0.0125[0m
+epoch1------train_loss:1.2903785705566406
+[31mepoch1--------val_mse:0.01305690361186862 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch2------train_loss:1.2161941528320312
+[31mepoch2--------val_mse:0.013055716951688131 | val_iou:0.0000 | pixel_error:0.0131[0m
+epoch0------train_loss:3.569433808908798
+[31mepoch0--------val_mse:3608539.5833333335 | val_iou:0.0000 | pixel_error:0.0135[0m
+epoch1------train_loss:0.07401026864536106
+[31mepoch1--------val_mse:10695500.333333334 | val_iou:0.0000 | pixel_error:0.0129[0m
+epoch0------train_loss:2.1696367661158242
+[31mepoch0--------val_mse:0.012409093428631219 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch0------train_loss:2.1553797721862793
+[31mepoch0--------val_mse:0.012408548471878986 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch0------train_loss:2.1327216227849326
+[31mepoch0--------val_mse:0.012409735699089207 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch0------train_loss:2.2464940945307412
+[31mepoch0--------val_mse:16976.047751913266 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch1------train_loss:2.2457685073216758
+[31mepoch1--------val_mse:16278.468351403062 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch2------train_loss:2.227301041285197
+[31mepoch2--------val_mse:15055.660235969388 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch3------train_loss:2.2371994654337564
+[31mepoch3--------val_mse:11634.425960618622 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch4------train_loss:2.163479824860891
+[31mepoch4--------val_mse:8.56768240247454 | val_iou:0.0000 | pixel_error:0.0378[0m
+epoch0------train_loss:2.269231120745341
+[31mepoch0--------val_mse:17764.371851084183 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch0------train_loss:31.324283123016357
+[31mepoch0--------val_mse:17640.864556760203 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch1------train_loss:32.401129722595215
+[31mepoch1--------val_mse:18056.793048469386 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch2------train_loss:31.96219793955485
+[31mepoch2--------val_mse:18673.891900510203 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch3------train_loss:31.71552562713623
+[31mepoch3--------val_mse:24362.475366709183 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch4------train_loss:26.386799653371174
+[31mepoch4--------val_mse:65002.28053252551 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch5------train_loss:23.223289171854656
+[31mepoch5--------val_mse:65018.68247767857 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch0------train_loss:21.623162587483723
+[31mepoch0--------val_mse:16632.474848533162 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch1------train_loss:20.025055567423504
+[31mepoch1--------val_mse:17099.23561065051 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch2------train_loss:20.791624704996746
+[31mepoch2--------val_mse:17856.875039859693 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch3------train_loss:19.970664978027344
+[31mepoch3--------val_mse:42449.1465242347 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch0------train_loss:3.8297128280003867
+[31mepoch0--------val_mse:16005.488699776786 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch1------train_loss:3.817452152570089
+[31mepoch1--------val_mse:16354.740632971938 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch2------train_loss:3.846019903818766
+[31mepoch2--------val_mse:16834.753029336734 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch3------train_loss:3.7618467013041177
+[31mepoch3--------val_mse:17539.858099489797 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch4------train_loss:3.8003371159235635
+[31mepoch4--------val_mse:21188.86862244898 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch5------train_loss:3.6018726030985513
+[31mepoch5--------val_mse:64648.80652104592 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch6------train_loss:3.478784720102946
+[31mepoch6--------val_mse:64940.95663265306 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch7------train_loss:3.456347107887268
+[31mepoch7--------val_mse:42416.7740752551 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch8------train_loss:3.374154885609945
+[31mepoch8--------val_mse:37385.938257334186 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch9------train_loss:3.3844074010849
+[31mepoch9--------val_mse:37934.14883609694 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch0------train_loss:3.5928325951099396
+[31mepoch0--------val_mse:30930.545758928572 | val_iou:0.0132 | pixel_error:0.9868[0m
+epoch1------train_loss:3.235397469997406
+[31mepoch1--------val_mse:14181.55287388393 | val_iou:0.0132 | pixel_error:0.9868[0m
+epoch2------train_loss:3.1196268796920776
+[31mepoch2--------val_mse:1595.6250697544642 | val_iou:0.0220 | pixel_error:0.5848[0m
+epoch3------train_loss:3.06040815114975
+[31mepoch3--------val_mse:29068.16629464286 | val_iou:0.0255 | pixel_error:0.4881[0m
+epoch4------train_loss:3.083225649595261
+[31mepoch4--------val_mse:28590.306640625 | val_iou:0.0248 | pixel_error:0.5038[0m
+epoch5------train_loss:3.009192928671837
+[31mepoch5--------val_mse:16809.40164620536 | val_iou:0.0323 | pixel_error:0.3753[0m
+epoch6------train_loss:3.018462687730789
+[31mepoch6--------val_mse:19612.374581473214 | val_iou:0.0336 | pixel_error:0.3524[0m
+epoch7------train_loss:3.058878868818283
+[31mepoch7--------val_mse:22986.624441964286 | val_iou:0.0311 | pixel_error:0.3908[0m
+epoch8------train_loss:2.999310863018036
+[31mepoch8--------val_mse:20534.64871651786 | val_iou:0.0329 | pixel_error:0.3602[0m
+epoch9------train_loss:3.006161057949066
+[31mepoch9--------val_mse:18753.973772321428 | val_iou:0.0359 | pixel_error:0.3193[0m
+epoch10------train_loss:2.9946959555149077
+[31mepoch10--------val_mse:26427.42550223214 | val_iou:0.0292 | pixel_error:0.4196[0m
+epoch11------train_loss:3.06225226521492
+[31mepoch11--------val_mse:26632.365234375 | val_iou:0.0286 | pixel_error:0.4290[0m
+epoch0------train_loss:7.180889564752579
+[31mepoch0--------val_mse:65018.298549107145 | val_iou:0.0132 | pixel_error:0.9868[0m
+epoch1------train_loss:6.111328858137131
+[31mepoch1--------val_mse:65018.29743303572 | val_iou:0.0132 | pixel_error:0.9868[0m
+epoch0------train_loss:2.979780322313309
+[31mepoch0--------val_mse:65018.295200892855 | val_iou:0.0132 | pixel_error:0.9868[0m
+epoch0------train_loss:2.3782425433397294
+[31mepoch0--------val_mse:7899.103585379465 | val_iou:0.0411 | pixel_error:0.2427[0m
+epoch1------train_loss:2.175324708223343
+[31mepoch1--------val_mse:14115.8515625 | val_iou:0.0432 | pixel_error:0.2321[0m
+epoch2------train_loss:2.1609067797660826
+[31mepoch2--------val_mse:11041.67661830357 | val_iou:0.0439 | pixel_error:0.1981[0m
+epoch3------train_loss:2.16369871199131
+[31mepoch3--------val_mse:0.027471164374479225 | val_iou:0.0000 | pixel_error:0.0134[0m
+epoch4------train_loss:2.1647745072841644
+[31mepoch4--------val_mse:9204.76060267857 | val_iou:0.0476 | pixel_error:0.1898[0m
+epoch5------train_loss:2.174107512831688
+[31mepoch5--------val_mse:12939.218052455357 | val_iou:0.0424 | pixel_error:0.2410[0m
+epoch6------train_loss:2.145376133918762
+[31mepoch6--------val_mse:128.71617780412947 | val_iou:0.0229 | pixel_error:0.1014[0m
+epoch0------train_loss:2.5374483664830527
+[31mepoch0--------val_mse:15551.062300701531 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch1------train_loss:2.56489896774292
+[31mepoch1--------val_mse:14435.335060586734 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch2------train_loss:2.478967825571696
+[31mepoch2--------val_mse:5194.109270368303 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch0------train_loss:2.5468939542770386
+[31mepoch0--------val_mse:15821.539959343112 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch1------train_loss:2.5459794203440347
+[31mepoch1--------val_mse:16165.944156568878 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch2------train_loss:2.551348606745402
+[31mepoch2--------val_mse:16198.11647002551 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch0------train_loss:2.3701372861862184
+[31mepoch0--------val_mse:12495.361108896685 | val_iou:0.0447 | pixel_error:0.2663[0m
+epoch0------train_loss:2.27238487303257
+[31mepoch0--------val_mse:0.012408476246862995 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch1------train_loss:2.365941736102104
+[31mepoch1--------val_mse:0.012408918263960858 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch0------train_loss:2.346821907162666
+[31mepoch0--------val_mse:10218.483209103953 | val_iou:0.0498 | pixel_error:0.1906[0m
+epoch1------train_loss:2.1791649043560026
+[31mepoch1--------val_mse:15085.117207429847 | val_iou:0.0481 | pixel_error:0.2402[0m
+epoch2------train_loss:2.1641097843647
+[31mepoch2--------val_mse:11315.354641661352 | val_iou:0.0555 | pixel_error:0.1805[0m
+epoch3------train_loss:2.230163586139679
+[31mepoch3--------val_mse:25695.997927295917 | val_iou:0.0124 | pixel_error:0.9876[0m
+epoch4------train_loss:2.158362942934036
+[31mepoch4--------val_mse:14339.351522640307 | val_iou:0.0415 | pixel_error:0.2884[0m
+epoch5------train_loss:2.1380387276411055
+[31mepoch5--------val_mse:13964.228954081633 | val_iou:0.0452 | pixel_error:0.2585[0m
+epoch6------train_loss:2.15961229801178
+[31mepoch6--------val_mse:10767.988490513393 | val_iou:0.0523 | pixel_error:0.1998[0m
+epoch7------train_loss:2.163906031847
+[31mepoch7--------val_mse:17507.50053810587 | val_iou:0.0411 | pixel_error:0.2991[0m
+epoch8------train_loss:2.137638953328133
+[31mepoch8--------val_mse:13051.104930644133 | val_iou:0.0503 | pixel_error:0.2340[0m
+epoch9------train_loss:2.121636813879013
+[31mepoch9--------val_mse:11973.945013552297 | val_iou:0.0544 | pixel_error:0.2160[0m
+epoch10------train_loss:2.1181322783231735
+[31mepoch10--------val_mse:7843.999790736607 | val_iou:0.0608 | pixel_error:0.1792[0m
+epoch11------train_loss:2.1156880110502243
+[31mepoch11--------val_mse:9284.772381218112 | val_iou:0.0652 | pixel_error:0.1661[0m
+epoch12------train_loss:2.1249805331230163
+[31mepoch12--------val_mse:9109.18247269611 | val_iou:0.0586 | pixel_error:0.1624[0m
+epoch13------train_loss:2.0807947337627413
+[31mepoch13--------val_mse:7164.014523875957 | val_iou:0.0733 | pixel_error:0.1391[0m
+epoch14------train_loss:2.0514991343021394
+[31mepoch14--------val_mse:2818.7731039864675 | val_iou:0.0890 | pixel_error:0.0833[0m
+epoch15------train_loss:2.1048895180225373
+[31mepoch15--------val_mse:6283.025151466837 | val_iou:0.0831 | pixel_error:0.1009[0m
+epoch16------train_loss:2.058645424246788
+[31mepoch16--------val_mse:7769.217354910715 | val_iou:0.0775 | pixel_error:0.1361[0m
+epoch17------train_loss:2.0669913828372954
+[31mepoch17--------val_mse:8033.886634048151 | val_iou:0.0729 | pixel_error:0.1468[0m
+epoch18------train_loss:2.0368480712175367
+[31mepoch18--------val_mse:5677.534349091199 | val_iou:0.0915 | pixel_error:0.1005[0m
+epoch19------train_loss:2.015527766942978
+[31mepoch19--------val_mse:5718.298633808992 | val_iou:0.1025 | pixel_error:0.0909[0m
+epoch20------train_loss:1.9972232908010483
+[31mepoch20--------val_mse:2796.2596335897642 | val_iou:0.1507 | pixel_error:0.0434[0m
+epoch21------train_loss:1.9529665559530258
+[31mepoch21--------val_mse:4497.598308952487 | val_iou:0.1192 | pixel_error:0.0697[0m
+epoch22------train_loss:1.9535746276378632
+[31mepoch22--------val_mse:3701.9826211734694 | val_iou:0.1335 | pixel_error:0.0583[0m
+epoch23------train_loss:1.9494785219430923
+[31mepoch23--------val_mse:5286.696847098215 | val_iou:0.1073 | pixel_error:0.0855[0m
+epoch24------train_loss:1.9451665878295898
+[31mepoch24--------val_mse:2918.9004728356185 | val_iou:0.1464 | pixel_error:0.0460[0m
+epoch25------train_loss:1.9685844659805298
+[31mepoch25--------val_mse:5548.838314134247 | val_iou:0.1069 | pixel_error:0.0867[0m
+epoch26------train_loss:1.9367325842380523
+[31mepoch26--------val_mse:4439.267767458546 | val_iou:0.1184 | pixel_error:0.0667[0m
+epoch27------train_loss:1.9265830904245376
+[31mepoch27--------val_mse:4586.517443598533 | val_iou:0.1250 | pixel_error:0.0688[0m
+epoch28------train_loss:1.9157442897558212
+[31mepoch28--------val_mse:3812.003099091199 | val_iou:0.1430 | pixel_error:0.0565[0m
+epoch29------train_loss:1.9149162590503692
+[31mepoch29--------val_mse:3202.868253746811 | val_iou:0.1498 | pixel_error:0.0483[0m
+epoch30------train_loss:1.915841180086136
+[31mepoch30--------val_mse:3672.5630879304845 | val_iou:0.1436 | pixel_error:0.0563[0m
+epoch31------train_loss:1.9024133265018464
+[31mepoch31--------val_mse:3297.358605209662 | val_iou:0.1503 | pixel_error:0.0460[0m
+epoch32------train_loss:1.9334408819675446
+[31mepoch32--------val_mse:3620.416802853954 | val_iou:0.1447 | pixel_error:0.0500[0m
+epoch33------train_loss:1.925757998228073
+[31mepoch33--------val_mse:4362.806665537309 | val_iou:0.1312 | pixel_error:0.0646[0m
+epoch34------train_loss:1.9234759867191316
+[31mepoch34--------val_mse:3740.9544702646685 | val_iou:0.1480 | pixel_error:0.0535[0m
+epoch35------train_loss:1.8984728127717971
+[31mepoch35--------val_mse:3478.6752431441328 | val_iou:0.1521 | pixel_error:0.0505[0m
+epoch36------train_loss:1.905052238702774
+[31mepoch36--------val_mse:3291.2124372209823 | val_iou:0.1588 | pixel_error:0.0461[0m
+epoch37------train_loss:1.91526959836483
+[31mepoch37--------val_mse:2865.052091637436 | val_iou:0.1603 | pixel_error:0.0406[0m
+epoch38------train_loss:1.8886184573173523
+[31mepoch38--------val_mse:2787.3707673987565 | val_iou:0.1638 | pixel_error:0.0390[0m
+epoch39------train_loss:1.916476485133171
+[31mepoch39--------val_mse:3022.1635418327487 | val_iou:0.1652 | pixel_error:0.0419[0m
+epoch40------train_loss:1.9020716011524201
+[31mepoch40--------val_mse:3353.092529296875 | val_iou:0.1571 | pixel_error:0.0460[0m
+epoch41------train_loss:1.9011310994625092
+[31mepoch41--------val_mse:3023.6969218351405 | val_iou:0.1735 | pixel_error:0.0403[0m
+epoch42------train_loss:1.877645817399025
+[31mepoch42--------val_mse:3631.5205327248086 | val_iou:0.1532 | pixel_error:0.0502[0m
+epoch43------train_loss:1.8836225777864457
+[31mepoch43--------val_mse:3134.8711560307715 | val_iou:0.1698 | pixel_error:0.0420[0m
+epoch44------train_loss:1.925414001941681
+[31mepoch44--------val_mse:3136.0509930046237 | val_iou:0.1736 | pixel_error:0.0418[0m
+epoch45------train_loss:1.8939204037189483
+[31mepoch45--------val_mse:3294.9589943399233 | val_iou:0.1694 | pixel_error:0.0439[0m
+epoch46------train_loss:1.904986745119095
+[31mepoch46--------val_mse:3259.062970842634 | val_iou:0.1717 | pixel_error:0.0435[0m
+epoch47------train_loss:1.8933865547180175
+[31mepoch47--------val_mse:3316.774249641263 | val_iou:0.1761 | pixel_error:0.0436[0m
+epoch48------train_loss:1.8794603019952774
+[31mepoch48--------val_mse:2617.2832703882336 | val_iou:0.1770 | pixel_error:0.0359[0m
+epoch49------train_loss:1.8615091443061829
+[31mepoch49--------val_mse:3114.1719597018496 | val_iou:0.1753 | pixel_error:0.0418[0m
+epoch50------train_loss:1.9011277437210083
+[31mepoch50--------val_mse:2857.529802594866 | val_iou:0.1781 | pixel_error:0.0387[0m
+epoch51------train_loss:1.9168097019195556
+[31mepoch51--------val_mse:4909.1255480707905 | val_iou:0.1286 | pixel_error:0.0686[0m
+epoch52------train_loss:1.9135320156812667
+[31mepoch52--------val_mse:3699.173586475606 | val_iou:0.1593 | pixel_error:0.0501[0m
+epoch53------train_loss:1.9361227363348008
+[31mepoch53--------val_mse:3075.9168676259565 | val_iou:0.1621 | pixel_error:0.0434[0m
+epoch54------train_loss:1.8925532847642899
+[31mepoch54--------val_mse:3158.729681521046 | val_iou:0.1617 | pixel_error:0.0433[0m
+epoch55------train_loss:1.913037696480751
+[31mepoch55--------val_mse:2904.043362364477 | val_iou:0.1716 | pixel_error:0.0392[0m
+epoch56------train_loss:1.9233409762382507
+[31mepoch56--------val_mse:4030.65148178412 | val_iou:0.1472 | pixel_error:0.0549[0m
+epoch57------train_loss:1.9564610958099364
+[31mepoch57--------val_mse:3956.199776785714 | val_iou:0.1285 | pixel_error:0.0574[0m
+epoch58------train_loss:2.292396974563599
+[31mepoch58--------val_mse:0.012409618922642298 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch59------train_loss:2.502773717045784
+[31mepoch59--------val_mse:0.012409249130560428 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch60------train_loss:2.5347891718149187
+[31mepoch60--------val_mse:0.012409385369748486 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch61------train_loss:2.5786082267761232
+[31mepoch61--------val_mse:0.012408898801219707 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch62------train_loss:2.542685428261757
+[31mepoch62--------val_mse:0.012410339044064892 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch63------train_loss:2.535908228158951
+[31mepoch63--------val_mse:0.012408392769949777 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch64------train_loss:2.5353859782218935
+[31mepoch64--------val_mse:0.012409210205078125 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch65------train_loss:2.5436945468187333
+[31mepoch65--------val_mse:0.01240944375797194 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch66------train_loss:2.5365718007087708
+[31mepoch66--------val_mse:0.012408490083655533 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch67------train_loss:2.53109558224678
+[31mepoch67--------val_mse:0.012409385369748486 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch68------train_loss:2.5498174250125887
+[31mepoch68--------val_mse:0.012409755161830358 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch69------train_loss:2.5730416744947435
+[31mepoch69--------val_mse:0.012410105491171077 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch70------train_loss:2.5345967233181
+[31mepoch70--------val_mse:0.012409735699089207 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch71------train_loss:2.5381987184286117
+[31mepoch71--------val_mse:0.012410592059699856 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch72------train_loss:2.5362000823020936
+[31mepoch72--------val_mse:0.012410105491171077 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch73------train_loss:2.545901298522949
+[31mepoch73--------val_mse:0.012409833012794962 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch74------train_loss:2.5438372790813446
+[31mepoch74--------val_mse:0.012409541071677695 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch75------train_loss:2.5427561342716216
+[31mepoch75--------val_mse:0.012410611522441007 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch76------train_loss:2.5467363476753233
+[31mepoch76--------val_mse:0.012410377969547194 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch77------train_loss:2.5560409843921663
+[31mepoch77--------val_mse:0.012409015577666613 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch78------train_loss:2.5758962750434877
+[31mepoch78--------val_mse:0.012410183342135683 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch79------train_loss:2.5438227891921996
+[31mepoch79--------val_mse:0.01240913235411352 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch80------train_loss:2.540058571100235
+[31mepoch80--------val_mse:0.012409599459901149 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch81------train_loss:2.564004045724869
+[31mepoch81--------val_mse:0.01240963838538345 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch82------train_loss:2.536518174409866
+[31mepoch82--------val_mse:0.012409385369748486 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch83------train_loss:2.502713534235954
+[31mepoch83--------val_mse:0.012409930326500717 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch84------train_loss:2.5365587055683134
+[31mepoch84--------val_mse:0.012408412232690928 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch85------train_loss:2.50271218419075
+[31mepoch85--------val_mse:0.01240930751878388 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch86------train_loss:2.5026139974594117
+[31mepoch86--------val_mse:0.012408645785584742 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch87------train_loss:2.558118161559105
+[31mepoch87--------val_mse:0.012409249130560428 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch88------train_loss:2.5696294605731964
+[31mepoch88--------val_mse:0.012408898801219707 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch89------train_loss:2.5467834949493406
+[31mepoch89--------val_mse:0.012410514208735252 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch90------train_loss:2.5526327013969423
+[31mepoch90--------val_mse:0.01240930751878388 | val_iou:0.0000 | pixel_error:0.0124[0m
+epoch91------train_loss:2.553382673859596
+[31mepoch91--------val_mse:0.012409073965890067 | val_iou:0.0000 | pixel_error:0.0124[0m
