@@ -11,8 +11,8 @@ class Trainer(object):
         self.model = model
         self.criterion = torch.nn.BCEWithLogitsLoss(pos_weight=torch.tensor([120.0]).cuda())  # 替换binary_cross_entropy
         # self.criterion = torch.nn.functional.binary_cross_entropy
-        self.optimizer = torch.optim.Adam(lr=0.0003, params=model.parameters())
-        self.epochs = 200
+        self.optimizer = torch.optim.Adam(lr=0.00002, params=model.parameters())
+        self.epochs = 400
         self.model.cuda()
 
 
@@ -85,7 +85,9 @@ class Trainer(object):
                     metrics_pixelerror.append(pixel_error)
 
             log_message = f'epoch{epoch}------train_loss:{sum(losses) / len(losses)}\n' +\
-                          f'\033[31mepoch{epoch}--------val_mse:{sum(metrics_mse) / len(metrics_mse)} | val_iou:{sum(metrics_iou)/len(metrics_iou):.4f} | pixel_error:{sum(metrics_pixelerror)/len(metrics_pixelerror):.4f}\033[0m'
+                          f'\033[31mepoch{epoch}--------val_mse:{sum(metrics_mse) / len(metrics_mse)} |\
+                        val_iou:{sum(metrics_iou)/len(metrics_iou):.4f} |\
+                        pixel_error:{sum(metrics_pixelerror)/len(metrics_pixelerror):.4f}\033[0m'
             # log_message = f'epoch{epoch}------train_loss:{sum(losses) / len(losses)}\n'
             print(log_message) # 打印训练 loss 到日志文件
             with open('training.log', 'a') as f:
