@@ -34,7 +34,7 @@ class MyDataset(Dataset):
         # 定义数据增强和预处理变换
         self.transform = transforms.Compose(
             [
-                transforms.RandomHorizontalFlip(p=0.5),  # 随机水平翻转，概率为50%
+                transforms.RandomHorizontalFlip(p=0.2),  # 随机水平翻转，概率为50%
                 transforms.RandomRotation(30),            # 随机旋转，角度范围为±30度
                 # ToTensor做了三件事：
                 # (1) 将PIL图像或numpy.ndarray转换为PyTorch的FloatTensor类型；

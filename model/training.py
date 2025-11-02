@@ -9,7 +9,7 @@ class Trainer(object):
         self.train_loader = train_loader
         self.test_loader = test_loader
         self.model = model
-        self.criterion = torch.nn.BCEWithLogitsLoss(pos_weight=torch.tensor([100.0]).cuda())  # 替换binary_cross_entropy
+        self.criterion = torch.nn.BCEWithLogitsLoss(pos_weight=torch.tensor([120.0]).cuda())  # 替换binary_cross_entropy
         # self.criterion = torch.nn.functional.binary_cross_entropy
         self.optimizer = torch.optim.Adam(lr=0.0003, params=model.parameters())
         self.epochs = 200
@@ -35,13 +35,14 @@ class Trainer(object):
                 output = self.model(img)
 
                 import cv2
-                print(f"gt.shape {mask.detach().cpu().numpy().shape}")
-                print(f"gt.max: {mask.max()}, gt.min: {mask.min()}, gt.sum: {mask.sum()/5}")
-                print(f"output shape: {output.detach().cpu().numpy().shape}")
-                print(f"output.max: {output.max()}, output.min: {output.min()}")
+                # print(f"gt.shape {mask.detach().cpu().numpy().shape}")
+                # print(f"gt.max: {mask.max()}, gt.min: {mask.min()}, gt.sum: {mask.sum()/5}")
+                # print(f"output shape: {output.detach().cpu().numpy().shape}")
+                # print(f"output.max: {output.max()}, output.min: {output.min()}")
                 cv2.imwrite('gt.png', mask[0].permute(1,2,0).detach().cpu().numpy()*255)
                 cv2.imwrite('predict.png', output[0].permute(1,2,0).detach().cpu().numpy()*255)
-                loss = self.criterion(output, mask) + dice_loss(output, mask, smooth=1e-6)
+                # loss = self.criterion(output, mask) + dice_loss(output, mask, smooth=1e-6)
+                loss = self.criterion(output, mask)
                 loss.backward()
                 self.optimizer.step()
                 losses.append(loss.item())

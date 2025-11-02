@@ -12,7 +12,7 @@ if __name__ == '__main__':
 
 
     dataset = MyDataset('data/val/img', 'data/val/gt')
-    dataset_test = MyDataset('data/val/img', 'data/val/gt')
+    dataset_test = MyDataset('data/train/img', 'data/train/gt')
     dataloader = DataLoader(dataset=dataset, batch_size=5, shuffle=True)
     dataloader_test = DataLoader(dataset=dataset_test, batch_size=4, shuffle=True)
 
